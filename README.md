@@ -68,11 +68,11 @@ pip install -r requirements.txt
 Create a `.env` file in the project root (already in `.gitignore`):
 
 ```env
-DB_HOST=localhost
+DB_HOST=your_db_host
 DB_PORT=5432
-DB_NAME=student_db
-DB_USER=postgres
-DB_PASSWORD=Post@1234
+DB_NAME=your_db_name
+DB_USER=your_db_user
+DB_PASSWORD=your_db_password
 
 REDIS_HOST=127.0.0.1
 REDIS_PORT=6379
@@ -183,10 +183,3 @@ Install all with:
 ```bash
 pip install -r requirements.txt
 ```
-
----
-
-## 🔒 Security Note
-
-> [!CAUTION]
-> Never commit your `.env` file. It is already listed in `.gitignore`. Rotate credentials before pushing this project to a public repository.
